@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /directory.html
 
 # AI 抓取与引用（数据目录内容为静态预渲染，无需渲染即可读取）
 User-agent: GPTBot

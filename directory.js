@@ -93,6 +93,11 @@ function renderCard(item) {
     const pending = createElement("span", "catalog-action disabled", "官网待核实");
     pending.setAttribute("aria-disabled", "true");
     actions.append(pending);
+    const promo = createElement("a", "catalog-action", "云境推荐（推广） ↗");
+    promo.href = "https://invite.yunjingvip.com/#/register?code=1aZQCuJF";
+    promo.target = "_blank";
+    promo.rel = "sponsored noreferrer";
+    actions.append(promo);
   }
   const isSaved = state.saved.has(item.id);
   const favorite = addActionButton(actions, isSaved ? "♥" : "♡", "save", item, isSaved ? "favorite saved" : "favorite");
@@ -182,6 +187,12 @@ function showDetails(item) {
     link.target = "_blank";
     link.rel = "sponsored noreferrer";
     content.append(link);
+  } else {
+    const promo = createElement("a", "catalog-action", "云境机场推荐（推广） ↗");
+    promo.href = "https://invite.yunjingvip.com/#/register?code=1aZQCuJF";
+    promo.target = "_blank";
+    promo.rel = "sponsored noreferrer";
+    content.append(promo);
   }
   document.querySelector("#detail-dialog").showModal();
 }
